@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>إعدادات المفتاح</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>إدخال مفتاح Gemini</h2>
+  <input type="text" id="keyInput" placeholder="أدخل المفتاح هنا">
+  <button id="saveKey">حفظ</button>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>الكلمات المفتاحية الذكية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>تشغيل Gemini</h1>
+  <button id="runGemini">ابدأ الآن</button>
+  <script src="popup.js"></script>
+</body>
+</html>

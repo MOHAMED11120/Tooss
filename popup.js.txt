@@ -1,0 +1,13 @@
+const geminiKey = "AIzaSyDgankvxh2vcjjxoFz55CVCYvc8226237g";
+
+document.getElementById("runGemini").addEventListener("click", async () => {
+  chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
+    chrome.scripting.executeScript({
+      target: { tabId: tabs[0].id },
+      func: (key) => {
+        alert("تم تشغيل Gemini باستخدام المفتاح:\n" + key);
+      },
+      args: [geminiKey]
+    });
+  });
+});
